@@ -1,3 +1,8 @@
 import ffmpeg
 
-ffmpeg.input("data/input.mp4").output("output.mp4", vcodec="libx264", acodec="aac").run()
+
+def main():
+    pass
+
+if __name__ == '__main__':
+    pass
